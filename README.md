@@ -24,8 +24,18 @@
 
 ## Experience
 
-### rinf.tech — Software Engineer  
-**Jul 2022 – Present**
+### rinf.tech (Outsourced to Deutsche Bank) — Software Engineer
+**Jul 2026 – Present**
+
+- Designed architectural setup with Micro Front-ends with Nx
+- Implementing testable Angular 20+ components with Jest
+- Creating a Web Interface on top of Camunda
+- Upgrading tech stack and refactoring legacy code to new Angular signals
+
+**Stack:** TypeScript, Node, Nx, NestJS, Angular, Camunda
+
+### rinf.tech (Outsourced to GHX Europe) — Software Engineer
+**Jul 2022 – 2025**
 
 - Migrated project from **Java 8 → Java 17** and **Java EE 8 → Jakarta EE 11**
 - Updated core dependencies (Hibernate, Shiro, Arquillian)
