@@ -25,7 +25,7 @@
 ## Experience
 
 ### rinf.tech (Outsourced to Deutsche Bank) — Software Engineer
-**Jul 2026 – Present**
+**Jan 2026 – Present**
 
 - Designed architectural setup with Micro Front-ends with Nx
 - Implementing testable Angular 20+ components with Jest
